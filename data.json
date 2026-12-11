@@ -12,6 +12,8 @@
  "start": 100000.0,
  "open_side": null,
  "open_n": 0,
+ "holding": false,
+ "sold_ict": null,
  "stance": "wait",
  "chart": [
   {
@@ -107,6 +109,6 @@
    "close": 3742.7
   }
  ],
- "updated_ict": "2026-12-11 20:19",
- "content_sha256": "97323e836d327508511bb6c9001c0b760b6f6ec05411c15ba1a96f3bbd602d7a"
+ "updated_ict": "2026-12-11 20:20",
+ "content_sha256": "6fe3cd2c4ea3b8638d56cd8ad0a62a663234c997ba9b1804b1a1cab7a3a718f7"
 }
