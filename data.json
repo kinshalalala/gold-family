@@ -2,9 +2,9 @@
  "bar_source": "huasengheng",
  "hsh": {
   "source": "huasengheng",
-  "buy": 60050.0,
-  "sell": 60130.0,
-  "as_time": "2026-12-14T07:36:27",
+  "buy": 59980.0,
+  "sell": 60060.0,
+  "as_time": "2026-12-14T07:38:09",
   "via": "apicheckpricev3.huasengheng.com"
  },
  "gta": {
@@ -15,9 +15,9 @@
   "seq": 1
  },
  "bar_fallback": false,
- "bar_buy": 60050.0,
- "bar_sell": 60130.0,
- "bar_asof": "2026-12-14T07:36:27",
+ "bar_buy": 59980.0,
+ "bar_sell": 60060.0,
+ "bar_asof": "2026-12-14T07:38:09",
  "plan_cards": [
   {
    "name_th": "แผนซื้อ 1: ราคาทะลุขึ้น",
@@ -145,6 +145,6 @@
    "close": 60150
   }
  ],
- "updated_ict": "2026-12-14 07:36",
- "content_sha256": "2e71ab366db0ff09d4d35aa1344bcc7e6b66c47a1d28199a8a80664f9ebd956b"
+ "updated_ict": "2026-12-14 07:30",
+ "content_sha256": "66f67206aceec68a24d23daa58e708da9f0dbb6288c61dbe2c013050d08b2b9d"
 }
